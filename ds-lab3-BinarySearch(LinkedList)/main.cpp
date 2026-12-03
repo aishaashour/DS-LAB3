@@ -2,7 +2,7 @@
 #include <vector>
 
 using namespace std;
-// Implement Bubble sort & selection sort on linked list
+// Implement Binary search on liked list
 
 class Node
 {
