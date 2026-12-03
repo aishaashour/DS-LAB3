@@ -4,7 +4,8 @@
 using namespace std;
 
 /// Insertion Sort
-void InsertionSort(int arr[], int n)
+
+void InsertionSort(int* arr, int n)
 {
     for(int i = 1; i < n; i++)
     {
@@ -19,11 +20,10 @@ void InsertionSort(int arr[], int n)
     }
 }
 
-void Display(int arr[], int n)
+void Display(int* arr, int n)
 {
     for(int i = 0; i < n; i++)
         cout << arr[i] << '\t';
-
     cout << endl;
 }
 

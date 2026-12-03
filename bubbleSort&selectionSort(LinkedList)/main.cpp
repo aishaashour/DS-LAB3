@@ -242,6 +242,7 @@ int main()
     l.add(2);
     l.display();
     l.BubbleSort();
+    cout<<"after bubble sort : ";
     l.display();
 
     LinkedList l2;
@@ -251,6 +252,7 @@ int main()
     l2.add(8);
     l2.add(2);
     l2.display();
+    cout<<"\nafter selection sort : ";
     l2.selectionSort();
     l2.display();
 
